@@ -518,7 +518,7 @@ export default function Home() {
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
-                  {group.skills.map((skill) => (
+                  {group.skills.map((skill: string) => (
                     <span
                       key={skill}
                       className="rounded-lg border border-[#493765] bg-[#1B1530] px-4 py-2 text-sm text-gray-200"
@@ -574,7 +574,7 @@ export default function Home() {
                 </p>
 
                 <ul className="mt-5 space-y-3">
-                  {internship.contributions.map((item) => (
+                  {internship.contributions.map((item: string) => (
                     <li key={item} className="flex gap-3 text-sm leading-7 text-gray-400">
                       <span className="text-[#A78BFA]">✦</span>
                       {item}
